@@ -10,7 +10,7 @@
     "report": "playwright show-report"
   },
   "dependencies": {
-    "@playwright/test": "^1.44.0",
+    "@playwright/test": "^1.62.0",
     "typescript": "^5.4.0"
   }
 }
